@@ -1,5 +1,3 @@
-# Photon key backup threat model
-
 ## Introduction
 
 The goal of the Photon SDK is to provide mobile bitcoin wallet developers with the building blocks for secure and easy-to-use key management. One very sensitive component is the seedless wallet backup. In this protocol the wallet private key is stored encrypted on iCloud/GDrive. The encryption key used to secure cloud content is stored on the photon-keyserver. We use the verified user's phone number to authenticate download of the key. In the following we discuss potential attack vector and mitigation strategies.
